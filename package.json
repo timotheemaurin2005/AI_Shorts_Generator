@@ -1,0 +1,27 @@
+{
+  "name": "short1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render MyComposition out/video.mp4",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "4.0.292",
+    "@remotion/player": "4.0.435",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "remotion": "4.0.292",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "zod": "^4.3.6"
+  },
+  "description": ""
+}

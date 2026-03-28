@@ -184,5 +184,5 @@ ISC
 ---
 
 <p align="center">
-  <b>Built with ❤️ and way too much attention to caption timing.</b>
+  <b>Built with love, agents and way too much attention to caption timing.</b>
 </p>
